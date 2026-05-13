@@ -1,3 +1,4 @@
+<img width="1919" height="1079" alt="ferreteria_cover" src="https://github.com/user-attachments/assets/d8cca4d1-07cd-4988-8a53-21a10905d04c" />
 # 🏭 Sistema de Gestión Integral (ERP SaaS) para Talleres y Comercios
 
 > **Plataforma cloud-native de gestión de recursos empresariales con soporte bi-monetario (USD/VES) y sincronización en tiempo real.**
