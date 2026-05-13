@@ -1,4 +1,3 @@
-<img width="1919" height="1079" alt="ferreteria_cover" src="https://github.com/user-attachments/assets/d8cca4d1-07cd-4988-8a53-21a10905d04c" />
 # 🏭 Sistema de Gestión Integral (ERP SaaS) para Talleres y Comercios
 
 > **Plataforma cloud-native de gestión de recursos empresariales con soporte bi-monetario (USD/VES) y sincronización en tiempo real.**
@@ -48,20 +47,21 @@ La solución utiliza una arquitectura desacoplada (Frontend separado del Backend
 > *Capturas de pantalla del entorno de producción.*
 
 **Dashboard Principal**
-<img width="1919" height="961" alt="1dashboard" src="https://github.com/user-attachments/assets/93faf93e-85cb-4260-9bd3-561e8e11607e" />
-
+<img width="1919" height="1079" alt="ferreteria_cover" src="https://github.com/user-attachments/assets/53822516-51f0-4b75-ad3b-19e38aa5dc2f" />
 
 **Punto de Venta (POS) con Conversión**
-<img width="1901" height="916" alt="2compras" src="https://github.com/user-attachments/assets/93532e2c-5955-481c-8050-fdcd22b7219d" />
+<img width="1919" height="1079" alt="seccion_ventas" src="https://github.com/user-attachments/assets/4ead6af8-01ed-4916-b1f4-90006ecab545" />
 
 **Compras de mercaderia**
-<img width="1919" height="920" alt="3comprasStock" src="https://github.com/user-attachments/assets/e6b1b840-112b-4b70-8b82-515934778348" />
+<img width="1919" height="1079" alt="seccion_compras" src="https://github.com/user-attachments/assets/e34249d1-73a1-4e18-82fa-884302985bb7" />
 
-**Reparaciones**
-<img width="1900" height="905" alt="4Reparaciones" src="https://github.com/user-attachments/assets/d43d264d-8fac-4ada-b00b-884d7c54b896" />
+**Divisas**
+<img width="1919" height="1079" alt="seccion_divisasERP" src="https://github.com/user-attachments/assets/a6b4362e-fd25-48f2-851c-0bba8c96aa7c" />
+
 
 **Inventario**
-<img width="1919" height="966" alt="5inventario" src="https://github.com/user-attachments/assets/98bd97f0-95ac-4fe6-bb0e-f891ae37055d" />
+<img width="1919" height="1079" alt="seccion_productos" src="https://github.com/user-attachments/assets/b61bc29b-1dd0-4263-b7a6-9f65b0666d0b" />
+
 
 
 ---
